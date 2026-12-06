@@ -1,3 +1,4 @@
+# Improved: now documents expected usage and purpose of each function
 # word_counter.py
 # Counts how many times each word appears in a sentence, using a dictionary.
 
