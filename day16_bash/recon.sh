@@ -34,3 +34,4 @@ main() {
 }
 
 main
+# Note: this repo is updated weekly as the internship progresses.
